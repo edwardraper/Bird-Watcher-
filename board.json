@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "sha256": "d9ec7c5d3e90073c989e50dcc8e07d999f7b8b5c60fed320d61397d2b455dce6",
+ "bytes": 51764,
+ "alternates": [
+  {
+   "image": "board-1.png",
+   "sha256": "e7f7d06a5951e1fb26ebdaaab4f9ba510819bfb281b25597edd1ff1bbf773ce2",
+   "bytes": 29079,
+   "headline": "Eurasian Wren"
+  },
+  {
+   "image": "board-2.png",
+   "sha256": "451fedc01ded80aeb11b03018d1e6b7ba2e8c233f6bf08fc159038dd11155dbb",
+   "bytes": 31227,
+   "headline": "Lesser Black-backed Gull"
+  },
+  {
+   "image": "board-3.png",
+   "sha256": "abb6f7f86c6941f68aef3f718a41a384a714ef13e584462136f68b25e2aa8c6b",
+   "bytes": 56685,
+   "headline": "Common Pochard"
+  }
+ ],
+ "width": 800,
+ "height": 480,
+ "generated_at": "2026-12-05T11:13:25+00:00",
+ "image": "board.png",
+ "headline": "Ring-necked Parakeet"
+}
