@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "sha256": "cdf8d3951aa39cdf4a8bc3bed9c099b8953b7d2644d696f02bd8c43c379e3762",
+ "bytes": 33528,
+ "alternates": [
+  {
+   "image": "board-1.png",
+   "sha256": "8758c40b4297f41e5b3ce889e25eb1d837ba2ae6d799c1e1665ef2bb0870f592",
+   "bytes": 30894,
+   "headline": "Eurasian Wren"
+  },
+  {
+   "image": "board-2.png",
+   "sha256": "d482716b9e7880388e2354311628fc94ecaf6e9d8fcb067cc57650d2757ccd54",
+   "bytes": 64356,
+   "headline": "Yellow-legged Gull"
+  },
+  {
+   "image": "board-3.png",
+   "sha256": "3585e69b2bcb38858a275c3f8737f56c05261aab29115efba84a4d183baeb5c1",
+   "bytes": 60203,
+   "headline": "Greater Scaup"
+  }
+ ],
+ "width": 800,
+ "height": 480,
+ "generated_at": "2026-12-12T15:06:42+00:00",
+ "image": "board.png",
+ "headline": "Eurasian Skylark"
+}
