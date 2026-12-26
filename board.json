@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "sha256": "d44a72d89c6cedb05b439cb23ab8a0a26dbf436d9dcf5fd0e3a274656f8eef61",
+ "bytes": 29073,
+ "alternates": [
+  {
+   "image": "board-1.png",
+   "sha256": "3f3f20d01d3af97119309f1edbd508a56a303016a4f365b1d07c11bf32148bc7",
+   "bytes": 30973,
+   "headline": "Eurasian Wren"
+  },
+  {
+   "image": "board-2.png",
+   "sha256": "ef161088fe67e4447ee2967957041ae0ace4624e4e6b9a97e938cf72d4cfacdf",
+   "bytes": 61412,
+   "headline": "Common Gull"
+  },
+  {
+   "image": "board-3.png",
+   "sha256": "42705dfde3d53e68cdc3e0ddfb15979d7c537568a635452867eee5864e4279c3",
+   "bytes": 31424,
+   "headline": "Lesser Black-backed Gull"
+  }
+ ],
+ "width": 800,
+ "height": 480,
+ "generated_at": "2026-12-26T20:29:40+00:00",
+ "image": "board.png",
+ "headline": "Redwing"
+}
