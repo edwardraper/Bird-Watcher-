@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "sha256": "f4469ddbd29c35d527c478c9c204c1df14a5a41317c8b994738a44ca2f243e2b",
+ "bytes": 30669,
+ "alternates": [
+  {
+   "image": "board-1.png",
+   "sha256": "bd07408a257bc9fbef564de16722c6b6db2c13a727c196897f7d2a9039b95cd6",
+   "bytes": 65002,
+   "headline": "Caspian Gull"
+  },
+  {
+   "image": "board-2.png",
+   "sha256": "2a18b4401037b6f44141cb85e28efeb872d8df15899abc7a57eef3ab45888d9f",
+   "bytes": 30571,
+   "headline": "Eurasian Wren"
+  },
+  {
+   "image": "board-3.png",
+   "sha256": "850dd4f58de8299624abc0711821b2237e2734ef22668654f49b87795d2aa1c5",
+   "bytes": 56273,
+   "headline": "Redpoll"
+  }
+ ],
+ "width": 800,
+ "height": 480,
+ "generated_at": "2027-01-02T15:52:48+00:00",
+ "image": "board.png",
+ "headline": "Eurasian Sparrowhawk"
+}
